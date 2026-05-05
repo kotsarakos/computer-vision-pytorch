@@ -1,4 +1,4 @@
-# computer-vision-pytorch
+# Computer-vision-pytorch
 
 A collection of deep learning experiments covering image classification, transfer learning, semantic segmentation, and object detection using PyTorch and torchvision.
 
