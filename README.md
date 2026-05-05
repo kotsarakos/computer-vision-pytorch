@@ -81,6 +81,11 @@ Side-by-side comparison of:
 Experiments vary learning rate and number of epochs. Results include training curves, final accuracy, and per-class sample predictions.
 
 ---
+## Author
+
+Konstantinos Kotsaras
+
+---
 
 ## Notes
 
